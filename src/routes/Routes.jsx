@@ -1,7 +1,7 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import App from "../App";
-import Register from "../Pages/Register";
 import Login from "../Pages/Login";
+import Register from "../Pages/Register";
 
 const routes = createBrowserRouter([
   {
